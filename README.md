@@ -2,25 +2,25 @@
 
 A Python-based console application to manage student records efficiently.
 
-## 👩‍💻 Author
+## Developed by
 **Harshitha Sriramoju**
 
-## 🚀 Features
+## Features
 - Add student records
 - View all students
 - Delete student by roll number
 - SQLite database storage
 
-## 🛠 Tech Stack
+## Tech Stack
 - Python 3
 - SQLite
 
-## 📂 Project Structure
+## Project Structure
 - src/ → Application logic
 - data/ → Database
 - README.md → Documentation
 
-## ⚙️ Installation
+## Installation
 ```bash
 git clone https://github.com/your-username/student-management-system.git
 cd student-management-system
